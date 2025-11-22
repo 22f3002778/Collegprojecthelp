@@ -1,0 +1,133 @@
+{
+  "siteInfo": {
+    "title": "IITM BS Degree Project Help - MAD1, MAD2, BDM, MLP",
+    "description": "Expert project help for IIT Madras BS Degree students. Get guidance on MAD1, MAD2, Business Data Management projects, and MLP Kaggle competitions from an experienced IITM student.",
+    "author": "IITM BS Student Helper",
+    "email": "ambujthakur2004@gmail.com",
+    "phone": "+91-7348117920",
+    "whatsapp": "917348117920"
+  },
+  "services": [
+    {
+      "id": "mad1",
+      "title": "MAD1 - Modern Application Development I",
+      "icon": "🎨",
+      "shortDesc": "Flask & Jinja2 web application development",
+      "fullDesc": "Complete guidance for your MAD1 project including Flask backend development, Jinja2 templating, SQLite database design, HTML/CSS frontend, and project documentation. I help with debugging, code reviews, and best practices.",
+      "topics": [
+        "Flask application architecture",
+        "Jinja2 templating and forms",
+        "SQLite database design & queries",
+        "RESTful API basics",
+        "HTML/CSS frontend integration",
+        "Project documentation & deployment"
+      ],
+      "keywords": "MAD1 project help, Flask project assistance, IITM MAD1 support"
+    },
+    {
+      "id": "mad2",
+      "title": "MAD2 - Modern Application Development II",
+      "icon": "⚡",
+      "shortDesc": "VueJS, Flask API & advanced web development",
+      "fullDesc": "Expert assistance for MAD2 projects covering VueJS frontend, Flask REST APIs, Redis caching, Celery batch jobs, and complete full-stack application development. Get help with architecture design and implementation.",
+      "topics": [
+        "VueJS components & state management",
+        "Flask RESTful API development",
+        "Redis caching strategies",
+        "Celery background tasks",
+        "Authentication & authorization",
+        "Full-stack integration & testing"
+      ],
+      "keywords": "MAD2 project help, VueJS Flask project, IITM MAD2 assistance"
+    },
+    {
+      "id": "bdm",
+      "title": "BDM - Business Data Management",
+      "icon": "📊",
+      "shortDesc": "Business Data Management project support",
+      "fullDesc": "Comprehensive support for Business Data Management projects including SQL query writing, database design, normalization, ER diagrams, data analysis, and optimization. Master database concepts, SQL joins, subqueries, and project implementation.",
+      "topics": [
+        "Complex SQL queries & joins",
+        "Database normalization (1NF to BCNF)",
+        "ER diagram design",
+        "Query optimization techniques",
+        "Data analysis & reporting",
+        "Transaction management & indexing"
+      ],
+      "keywords": "BDM project help, Business Data Management project, database project help, IITM BDM support"
+    },
+    {
+      "id": "mlp",
+      "title": "MLP - Machine Learning Practice",
+      "icon": "🤖",
+      "shortDesc": "Kaggle competitions & ML model development",
+      "fullDesc": "Guidance for MLP Kaggle projects including data preprocessing, feature engineering, model selection, hyperparameter tuning, and competition strategies. Learn practical ML implementation and achieve better leaderboard rankings.",
+      "topics": [
+        "Data preprocessing & cleaning",
+        "Feature engineering techniques",
+        "Model selection & evaluation",
+        "Hyperparameter tuning",
+        "Kaggle competition strategies",
+        "Model interpretation & deployment"
+      ],
+      "keywords": "MLP Kaggle project guidance, machine learning help, IITM MLP support"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Rahul K.",
+      "course": "MAD2 Student",
+      "text": "Amazing help with my MAD2 project! The VueJS and Flask integration was confusing, but the explanations were crystal clear. Scored 95%!",
+      "rating": 5
+    },
+    {
+      "name": "Priya S.",
+      "course": "BDM Student",
+      "text": "SQL queries became so much easier to understand. The step-by-step approach to complex joins and subqueries helped me ace my BDM project.",
+      "rating": 5
+    },
+    {
+      "name": "Amit M.",
+      "course": "MLP Student",
+      "text": "Great guidance on feature engineering for the Kaggle competition. Improved my leaderboard rank significantly!",
+      "rating": 5
+    },
+    {
+      "name": "Sneha R.",
+      "course": "MAD1 Student",
+      "text": "Very patient and thorough explanations. Helped me understand Flask routing and templates from scratch. Highly recommended!",
+      "rating": 5
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How does the project help service work?",
+      "answer": "I provide one-on-one guidance through video calls, code reviews, and detailed explanations. We'll work together on your project, ensuring you understand every concept while building a high-quality submission."
+    },
+    {
+      "question": "What courses do you support?",
+      "answer": "Currently, I provide help for MAD1, MAD2, BDM, and MLP diploma-level courses. I'm an active IITM BS student with hands-on experience in all these subjects."
+    },
+    {
+      "question": "How much do your services cost?",
+      "answer": "Pricing varies based on the course and level of support needed. Contact me via WhatsApp or email for a detailed quote. I offer flexible packages for different budgets."
+    },
+    {
+      "question": "Can you complete my entire project?",
+      "answer": "No, I focus on teaching and guiding you to complete your own project. This ensures you learn the concepts and can defend your work during evaluations. I provide code reviews, debugging help, and conceptual clarity."
+    },
+    {
+      "question": "How quickly can you respond to queries?",
+      "answer": "I typically respond within 2-4 hours during daytime (9 AM - 9 PM IST). For urgent queries, WhatsApp is the fastest way to reach me."
+    },
+    {
+      "question": "Do you provide help during exams?",
+      "answer": "I provide project guidance and conceptual clarity before exams. I do not provide any assistance during live exams or assessments, as that would violate academic integrity."
+    }
+  ],
+  "socialLinks": {
+    "github": "https://github.com/yourusername",
+    "linkedin": "https://linkedin.com/in/yourusername",
+    "twitter": "https://twitter.com/yourusername"
+  }
+}
